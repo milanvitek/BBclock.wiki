@@ -2,8 +2,8 @@
 - mostly 3d printable
 - use of max m3 bolts and heat-set inserts
 - use of 6mm balls for "display" (airsoft bbs)
-- pixelated 7 segment "display" 
-> - 3 collumns, 5 balls each
+- pixelated 7 segment "display" in hh:mm format
+> - 3 collumns, 5 balls each, 4 digits total
 - black and white balls
 - ball catch/release at the bottom of column 
 > - solenoid for each column to allow custom release patterns
@@ -36,4 +36,9 @@
 > - probably IR black/white ball recognition
 - ball elevator control
 > - sensing full sorted magazine? timer?
+
+# General
+- silly
+- fun to look at
+- impractical
 
