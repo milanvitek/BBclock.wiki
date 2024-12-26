@@ -11,7 +11,8 @@
 - ball elevator
 > - airsoft spin magazine loader
 - ball sorting
-- sorted ball magazine
+- sorted ball magazine - one for each colour, above each other?
+> > slanted from one side, once first channel is full the next one fills, overflow tube back to main magazine, once overflowing signal full
 - column loading (sorted balls)
 > - solenoid for each colour magazine
 - heat management for solenoids
