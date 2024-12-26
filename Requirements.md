@@ -12,7 +12,7 @@
 > - airsoft spin magazine loader
 - ball sorting
 - sorted ball magazine - one for each colour, above each other?
-> - slanted from one side, once first channel is full the next one fills, overflow tube back to main magazine, once both colours overflowing signal full
+> - slanted from one side, once first channel is full the next one fills, overflow tube back to main magazine, once both colours overflowing signal full, maximum of five balls of each colour in one column is needed
 - column loading (sorted balls)
 > - solenoid for each colour magazine
 - heat management for solenoids
@@ -36,7 +36,7 @@
 - ball sorter control
 > - probably IR black/white ball recognition
 - ball elevator control
-> - sensing full sorted magazine? timer?
+> - sensing full sorted magazine? colour recognition on overflow, once both colour overflowing its full
 
 # General
 - silly
